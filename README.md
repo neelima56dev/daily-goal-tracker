@@ -1,3 +1,4 @@
+cd path/to/your-project-folder
 # CarrotToons - A Daily Goal Tracker
 
 This is a Next.js starter project for a cute and aesthetic daily goal tracker app. It uses Genkit to power AI-driven motivational messages and sticker rewards.
